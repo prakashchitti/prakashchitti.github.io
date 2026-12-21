@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reddy Prakash | Creative Developer</title>
+<meta name="description" content="Portfolio of Reddy Prakash, a Computer Science student and creative web developer from Andhra Pradesh, India.">
+<link rel="canonical" href="https://reddyprakash.me">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reddy Prakash | Creative Developer">
+<meta property="og:description" content="Technology. Creativity. Continuous Learning.">
+<meta property="og:url" content="https://reddyprakash.me">
+<meta property="og:image" content="https://reddyprakash.me/assets/prakash.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ff6b35'/><text x='16' y='23' font-size='20' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'>P</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="intro" aria-hidden="true">
+  <p>WELCOME TO</p>
+  <strong>PRAKASH’S WORLD</strong>
+  <span>Technology. Creativity. Continuous Learning.</span>
+</div>
+
+<div class="glow" aria-hidden="true"></div>
+<div class="ring" aria-hidden="true"></div>
+<div class="shapes" aria-hidden="true"><i class="orb"></i><i class="cube"></i><i class="halo"></i></div>
+
+<header>
+  <b>RP.</b>
+  <nav aria-label="Sections">
+    <button data-open="about">About</button>
+    <button data-open="projects">Projects</button>
+    <button data-open="education">Education</button>
+    <button data-open="contact">Contact</button>
+  </nav>
+</header>
+
+<main class="hero" id="home">
+  <section class="copy">
+    <p class="hello">HELLO, I’M PRAKASH</p>
+    <h1>REDDY<br>PRAKASH</h1>
+    <ul class="roles">
+      <li class="on">CREATIVE DEVELOPER.</li>
+      <li>WEB DEVELOPER.</li>
+      <li>TECH ENTHUSIAST.</li>
+      <li>DIGITAL CREATOR.</li>
+    </ul>
+    <p>Exploring technology, crafting digital experiences and turning creative ideas into reality.</p>
+    <p class="muted">Building digital experiences with technology, creativity and curiosity.<br>Andhra Pradesh, India.</p>
+    <div class="actions">
+      <button class="btn solid" data-open="projects">EXPLORE MY WORK</button>
+      <button class="btn" data-open="contact">GET IN TOUCH</button>
+      <a href="https://github.com/prakashchitti" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <figure class="photo">
+    <div class="frame tilt">
+      <img src="assets/prakash.jpg" alt="Reddy Prakash">
+      <div class="fallback" hidden><b>RP</b><span>Photo coming soon</span></div>
+    </div>
+    <figcaption class="glass">B.Tech CSE student</figcaption>
+  </figure>
+</main>
+
+<nav class="dock" aria-label="Quick tools">
+  <a href="#home" data-tip="Home" aria-label="Home" class="active"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg></a>
+  <a href="https://github.com/prakashchitti" target="_blank" rel="noopener" data-tip="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></a>
+  <button data-open="projects" data-tip="Projects" aria-label="Projects"><svg viewBox="0 0 24 24"><path d="M3 6h6l2 3h10v10H3z"/></svg></button>
+  <a href="https://github.com/prakashchitti/student-tools" target="_blank" rel="noopener" data-tip="Student Tools" aria-label="Student Tools"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 7h8M8 12h1M12 12h1M16 12v5M8 17h5"/></svg></a>
+  <button data-open="contact" data-tip="Contact" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 7l9 7 9-7"/></svg></button>
+</nav>
+
+<dialog id="about" aria-labelledby="t-about">
+  <button class="close" aria-label="Close">×</button>
+  <h2 id="t-about">About me</h2>
+  <p>I’m a computer science student interested in technology, web development, creative design and building digital experiences.</p>
+</dialog>
+
+<dialog id="projects" aria-labelledby="t-projects">
+  <button class="close" aria-label="Close">×</button>
+  <h2 id="t-projects">Projects</h2>
+  <div class="cards">
+    <article class="card tilt">
+      <h3>Student Tools</h3>
+      <p>A student-focused website containing useful calculators and academic utilities.</p>
+      <ul><li>Percentage Calculator</li><li>Attendance Calculator</li><li>Smart Calculator</li></ul>
+      <a href="https://github.com/prakashchitti/student-tools" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+    <article class="card tilt">
+      <h3>RESQ</h3>
+      <a href="https://github.com/prakashchitti/resq" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+  </div>
+</dialog>
+
+<dialog id="education" aria-labelledby="t-edu">
+  <button class="close" aria-label="Close">×</button>
+  <h2 id="t-edu">Education</h2>
+  <h3>B.Tech in Computer Science and Engineering</h3>
+  <p>Siddharth Institute of Engineering &amp; Technology, Puttur, Andhra Pradesh, India.</p>
+</dialog>
+
+<dialog id="contact" aria-labelledby="t-contact">
+  <button class="close" aria-label="Close">×</button>
+  <h2 id="t-contact">Get in touch</h2>
+  <p>GitHub: <a href="https://github.com/prakashchitti" target="_blank" rel="noopener">github.com/prakashchitti</a></p>
+  <!-- EDIT: replace the two placeholders below -->
+  <p>Email: your-email@example.com</p>
+  <p>Other: add your contact information here</p>
+</dialog>
+</body>
+</html>
