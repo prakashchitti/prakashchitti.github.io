@@ -39,3 +39,9 @@ dialog a{text-decoration:underline;overflow-wrap:anywhere}
   header{display:flex;flex-wrap:wrap;justify-content:space-between}
 }
 @media(prefers-reduced-motion:reduce){.badge svg{animation:none}}
+body{min-height:0}
+.hero{grid-template-columns:1.1fr 1fr;padding:4rem 5vw 2rem}
+.frame{height:auto}
+.frame img{height:auto}
+.badge{position:relative;left:auto;bottom:auto;margin:0 0 3rem 5vw}
+header{padding:1.5rem 6vw}
