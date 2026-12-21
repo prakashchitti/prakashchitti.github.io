@@ -2,10 +2,9 @@ const $$ = s => document.querySelectorAll(s);
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-// Start hero animations as the intro leaves
 setTimeout(() => document.body.classList.add('ready'), calm ? 0 : 2800);
 
-// Photo fallback (also catches errors that happened before this script ran)
+// Photo fallback
 const img = document.querySelector('.frame img');
 const showFallback = () => {
   img.hidden = true;
@@ -14,7 +13,7 @@ const showFallback = () => {
 img.addEventListener('error', showFallback);
 if (img.complete && !img.naturalWidth) showFallback();
 
-// Rotate the highlighted title
+// Rotating title highlight
 const roles = $$('.roles li');
 let current = 0;
 if (!calm) setInterval(() => {
@@ -24,31 +23,24 @@ if (!calm) setInterval(() => {
 }, 2200);
 
 // Panels
-const home = document.querySelector('.dock [href="#home"]');
-function setActive(id) {
-  $$('.dock > *').forEach(el => el.classList.toggle('active', el.dataset.open === id));
-  if (!id) home.classList.add('active');
-}
 function closePanel(d) {
   if (d.classList.contains('closing')) return;
   d.classList.add('closing');
   setTimeout(() => { d.close(); d.classList.remove('closing'); }, calm ? 0 : 240);
 }
-$$('[data-open]').forEach(btn => btn.addEventListener('click', () => {
-  document.getElementById(btn.dataset.open).showModal();
-  setActive(btn.dataset.open);
-}));
+$$('[data-open]').forEach(btn => btn.addEventListener('click', () =>
+  document.getElementById(btn.dataset.open).showModal()));
 $$('dialog').forEach(d => {
   d.querySelector('.close').addEventListener('click', () => closePanel(d));
-  d.addEventListener('click', e => { if (e.target === d) {
+  d.addEventListener('click', e => {
     const r = d.getBoundingClientRect();
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) closePanel(d);
-  }});
+    const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    if (e.target === d && outside) closePanel(d);
+  });
   d.addEventListener('cancel', e => { e.preventDefault(); closePanel(d); });
-  d.addEventListener('close', () => setActive());
 });
 
-// Desktop-only 3D tilt, cursor ring and glow
+// Desktop-only 3D tilt and cursor glow
 if (fine && !calm) {
   const ring = document.querySelector('.ring');
   const glow = document.querySelector('.glow');
