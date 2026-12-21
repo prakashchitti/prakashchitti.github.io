@@ -4,33 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reddy Prakash | Creative Developer</title>
-<meta name="description" content="Portfolio of Reddy Prakash, a Computer Science student and creative web developer from Andhra Pradesh, India.">
+<meta name="description" content="Portfolio of Reddy Prakash, a Computer Science student and web developer from Andhra Pradesh, India.">
 <link rel="canonical" href="https://reddyprakash.me">
-<meta property="og:type" content="website">
 <meta property="og:title" content="Reddy Prakash | Creative Developer">
 <meta property="og:description" content="Technology. Creativity. Continuous Learning.">
 <meta property="og:url" content="https://reddyprakash.me">
-<meta property="og:image" content="https://reddyprakash.me/assets/prakash.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ff6b35'/><text x='16' y='23' font-size='20' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'>P</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://reddyprakash.me/assets/prakash.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ff6b35'/><text x='16' y='23' font-size='20' font-family='sans-serif' text-anchor='middle' fill='white'>P</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 </head>
 <body>
-<div class="intro" aria-hidden="true">
-  <p>WELCOME TO</p>
-  <strong>PRAKASH’S WORLD</strong>
-  <span>Technology. Creativity. Continuous Learning.</span>
-</div>
-
-<div class="glow" aria-hidden="true"></div>
-<div class="ring" aria-hidden="true"></div>
-<div class="shapes" aria-hidden="true"><i class="orb"></i><i class="cube"></i><i class="halo"></i></div>
+<div class="intro" aria-hidden="true"><p>WELCOME TO</p><strong>PRAKASH’S WORLD</strong><span>Technology. Creativity. Continuous Learning.</span></div>
+<div class="glow" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
 
 <header>
-  <b>RP.</b>
-  <nav aria-label="Sections">
+  <b>&lt;/&gt; Reddy Prakash</b>
+  <nav>
     <button data-open="about">About</button>
     <button data-open="projects">Projects</button>
     <button data-open="education">Education</button>
@@ -40,65 +31,33 @@
 
 <main class="hero">
   <section class="copy">
-    <p class="hello">HELLO, I’M PRAKASH</p>
-    <h1>REDDY<br>PRAKASH</h1>
-    <ul class="roles">
-      <li class="on">CREATIVE DEVELOPER.</li>
-      <li>WEB DEVELOPER.</li>
-      <li>TECH ENTHUSIAST.</li>
-      <li>DIGITAL CREATOR.</li>
-    </ul>
+    <h1>Hi, I’m Prakash,<br>a Web Developer</h1>
+    <ul class="roles"><li class="on">Creative Developer</li><li>Tech Enthusiast</li><li>Digital Creator</li></ul>
     <p>Exploring technology, crafting digital experiences and turning creative ideas into reality.</p>
-    <p class="muted">Building digital experiences with technology, creativity and curiosity.<br>Andhra Pradesh, India.</p>
-    <div class="actions">
-      <button class="btn solid" data-open="projects">EXPLORE MY WORK</button>
-      <button class="btn" data-open="contact">GET IN TOUCH</button>
-    </div>
+    <button class="round" data-open="projects" aria-label="Explore my work">↓</button>
   </section>
 
-  <figure class="photo">
-    <div class="frame tilt">
-      <img src="assets/prakash.jpg" alt="Reddy Prakash">
-      <div class="fallback" hidden><b>RP</b><span>Photo coming soon</span></div>
-    </div>
-    <figcaption class="glass">B.Tech CSE student</figcaption>
+  <figure class="frame">
+    <img src="assets/prakash.png" alt="Reddy Prakash">
+    <div class="fallback" hidden><b>RP</b><span>Photo coming soon</span></div>
   </figure>
+
+  <aside>
+    <section><h2>About me</h2><p>Computer Science student from Andhra Pradesh, India.</p><button data-open="about">Learn more</button></section>
+    <section><h2>My work</h2><p>Student Tools and RESQ.</p><button data-open="projects">Browse projects</button></section>
+    <section><h2>Get in touch</h2><a href="mailto:reddyprakashchittigari123@gmail.com">Email me</a></section>
+  </aside>
 </main>
 
-<dialog id="about" aria-labelledby="t-about">
-  <button class="close" aria-label="Close">×</button>
-  <h2 id="t-about">About me</h2>
-  <p>I’m a computer science student interested in technology, web development, creative design and building digital experiences.</p>
+<dialog id="about"><button class="close" aria-label="Close">×</button><h2>About me</h2><p>I’m a computer science student interested in technology, web development, creative design and building digital experiences.</p></dialog>
+
+<dialog id="projects"><button class="close" aria-label="Close">×</button><h2>Projects</h2>
+  <article><h3>Student Tools</h3><p>Percentage, Attendance and Smart calculators.</p><a href="https://reddyprakash.me/student-tools/" target="_blank" rel="noopener">Open website</a></article>
+  <article><h3>RESQ</h3><a href="https://reddyprakash.me/resq/" target="_blank" rel="noopener">Open website</a></article>
 </dialog>
 
-<dialog id="projects" aria-labelledby="t-projects">
-  <button class="close" aria-label="Close">×</button>
-  <h2 id="t-projects">Projects</h2>
-  <div class="cards">
-    <article class="card tilt">
-      <h3>Student Tools</h3>
-      <p>A student-focused website containing useful calculators and academic utilities.</p>
-      <ul><li>Percentage Calculator</li><li>Attendance Calculator</li><li>Smart Calculator</li></ul>
-      <a href="https://reddyprakash.me/student-tools/" target="_blank" rel="noopener">Open website</a>
-    </article>
-    <article class="card tilt">
-      <h3>RESQ</h3>
-      <a href="https://reddyprakash.me/resq/" target="_blank" rel="noopener">Open website</a>
-    </article>
-  </div>
-</dialog>
+<dialog id="education"><button class="close" aria-label="Close">×</button><h2>Education</h2><p>B.Tech in Computer Science and Engineering, Siddharth Institute of Engineering &amp; Technology, Puttur, Andhra Pradesh, India.</p></dialog>
 
-<dialog id="education" aria-labelledby="t-edu">
-  <button class="close" aria-label="Close">×</button>
-  <h2 id="t-edu">Education</h2>
-  <h3>B.Tech in Computer Science and Engineering</h3>
-  <p>Siddharth Institute of Engineering &amp; Technology, Puttur, Andhra Pradesh, India.</p>
-</dialog>
-
-<dialog id="contact" aria-labelledby="t-contact">
-  <button class="close" aria-label="Close">×</button>
-  <h2 id="t-contact">Get in touch</h2>
-  <p>Email: <a href="mailto:reddyprakashchittigari123@gmail.com">reddyprakashchittigari123@gmail.com</a></p>
-</dialog>
+<dialog id="contact"><button class="close" aria-label="Close">×</button><h2>Get in touch</h2><p><a href="mailto:reddyprakashchittigari123@gmail.com">reddyprakashchittigari123@gmail.com</a></p></dialog>
 </body>
 </html>
